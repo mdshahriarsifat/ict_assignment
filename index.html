@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=1200">
 <title>Chapter 8 — Emerging Technologies: Data Analytics, AI & ML</title>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -276,23 +276,7 @@ nav {
 .reveal.visible { opacity: 1; transform: translateY(0); }
 
 /* ===== RESPONSIVE ===== */
-@media (max-width: 768px) {
-  .top-bar { flex-direction: column; gap: 0.2rem; text-align: center; padding: 0.5rem 1rem;}
-  nav { top: 45px; }
-  .view { margin-top: 105px; }
-
-  .menu-toggle { display: block; }
-  .nav-links {
-    position: fixed; top: 0; right: -250px; width: 250px; height: 100vh;
-    background: var(--navy); flex-direction: column; padding: 5rem 2rem;
-    transition: right 0.3s ease; z-index: 1006; box-shadow: -4px 0 24px rgba(0,0,0,0.5);
-  }
-  .nav-links.active { right: 0; }
   
-  .two-col, .ml-grid { grid-template-columns: 1fr; }
-  .hero h1 { font-size: 2.2rem; }
-  .career-row { grid-template-columns: 1fr 1fr; }
-  .career-row .career-skills { display: none; }
 }
 </style>
 </head>
